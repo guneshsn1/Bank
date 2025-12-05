@@ -1,0 +1,1 @@
+That is a bank program where you can deposit money, withdraw money, or show your balance.
